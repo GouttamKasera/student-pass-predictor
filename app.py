@@ -87,4 +87,4 @@ with st.expander("See the training data"):
     st.dataframe(students, height=260)
 
 st.divider()
-st.caption("Built live in class · codeWithShivah · learn.rajeevshivah.me")
+st.caption("A hands-on ML project built by Gouttam Kasera while learning through CodeWithShivah live classes.")
